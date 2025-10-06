@@ -1,0 +1,102 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 32px;
+  padding: 62px 124px;
+}
+
+.main-header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  height: 44px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 0.5px solid var(--gray-200);
+  color: var(--white);
+  height: 44px;
+  padding: 0 16px;
+  transition: background 0.3s;
+}
+
+.btn-outline:hover {
+  background: var(--gray-200)
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.btn-primary {
+  padding: 0 24px;
+  background: var(--accent-600);
+  border: 1px solid var(--accent-500);
+  border-radius: 6px;
+  color: var(--white);
+  transition: 0.5s;
+}
+
+.btn-primary:hover {
+  opacity: 0.8;
+}
+
+.w-150 {
+  width: 150px;
+  justify-content: center;
+}
+
+.prompt-title {
+  font-weight: 600;
+  font-size: 32px;
+  outline: none;
+}
+
+.prompt-content {
+  font-size: 16px;
+  line-height: 32px;
+  color: var(--white);
+  outline: none;
+}
+
+.editable-wrapper {
+  position: relative;
+}
+
+.editable-wrapper::before {
+  content:attr(data-placeholder);
+  position: absolute;
+  color: var(--gray-200);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.editable-wrapper.is-empty::before {
+  opacity: 1;
+}
+
+#title-wrapper.is-empty {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--gray-200);
+}
+
+#content-wrapper.is-empty {
+  font-size: 16px;
+  color: var(--gray-200);
+}
